@@ -1,0 +1,18 @@
+[project]
+name = "8-final"
+version = "0.1.0"
+description = ""
+authors = [{ name = "Andrei", email = "itunereg@gmail.com" }]
+readme = "README.md"
+requires-python = ">=3.14,<4.0"
+dependencies = ["httpx (>=0.29.0,<0.30.0)", "textual (>=8.2.8,<9.0.0)"]
+
+[tool.poetry]
+packages = [{ include = "8_final", from = "src" }]
+
+[tool.poetry.scripts]
+monitoring = "src.8_final.main:run"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
