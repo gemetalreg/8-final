@@ -11,7 +11,7 @@ dependencies = ["httpx (>=0.29.0,<0.30.0)", "textual (>=8.2.8,<9.0.0)"]
 packages = [{ include = "monitoring", from = "src" }]
 
 [tool.poetry.scripts]
-monitoring = "src.monitoring.main:run"
+monitoring = "src.monitoring.main:main"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
