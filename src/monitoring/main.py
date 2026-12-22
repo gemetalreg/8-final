@@ -71,7 +71,7 @@ class UrlMonitorApp(App):
             "Код ответа",
             "Время последней проверки",
         )
-
+        table.focus()
         # Тестовые данные для наглядности верстки (можно удалить)
         table.add_row("https://example.com", "60 сек", "Ожидание", "-", "-")
         table.add_row("https://google.com", "30 сек", "ОК", "200", "14:30:05")
