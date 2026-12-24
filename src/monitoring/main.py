@@ -8,7 +8,7 @@ from textual.binding import Binding
 from textual.containers import Horizontal, Vertical
 from textual.widgets import Button, DataTable, Footer, Header, Input
 
-DATA_FILE = Path("urls.txt")
+DATA_FILE = Path(__file__).parent / "urls.txt"
 
 
 class URLMonitorApp(App):
@@ -77,7 +77,7 @@ class URLMonitorApp(App):
             if not line or "," not in line:
                 continue
             url, interval_str = line.rsplit(",", 1)
-            if interval_str.isdigit():
+            if interval_str.isdigit() and int(interval_str) > 0:
                 self.add_url_entry(url.strip(), int(interval_str), save=False)
 
     def save_to_file(self) -> None:
